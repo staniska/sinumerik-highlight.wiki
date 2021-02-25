@@ -1,4 +1,4 @@
-###Welcome to the sinumerik-highlight Wiki!
+### Welcome to the sinumerik-highlight Wiki!
 
 >There is no English version of the wiki yet. 
 >If you would like to help with its creation, please contact the author
