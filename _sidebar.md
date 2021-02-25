@@ -8,5 +8,5 @@
 [comment]: <> (* [User manual][usermanual])
 
 [home]: Home.md
-[1st]:[1st.md]
-[2nd]:[2nd.md]
+[1st]:[https://github.com/staniska/sinumerik-highlight/wiki/1st]
+[2nd]:[https://github.com/staniska/sinumerik-highlight/wiki/2nd]
