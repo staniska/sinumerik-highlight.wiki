@@ -1,1 +1,1 @@
-Welcome to the sinumerik-highlight wiki!
+Welcome to the sinumerik-highlight Wiki!
