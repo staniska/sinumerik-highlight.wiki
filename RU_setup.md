@@ -7,7 +7,7 @@
 
 После установки редактора переходим в меню Edit-Preferences
 
-![Edit - Prefernces](/images/RU_setup/Edit-prefernces.png)
+![Edit - Prefernces](/images/RU_setup/Edit-preferences.png)
 
 
 [Atom]:https://atom.io/
