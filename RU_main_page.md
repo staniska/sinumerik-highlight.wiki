@@ -13,4 +13,4 @@
 
 
 [Atom]:https://atom.io/
-[RU_setup]:https://github.com/staniska/sinumerik-highlight/wiki/RU_setup
+[RU_setup]:https://github.com/staniska/sinumerik-highlight/wiki/RU_install
