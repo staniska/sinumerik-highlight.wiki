@@ -5,13 +5,20 @@
 В первую очередь необходимо скачать редактор Atom, соответствующий вашей системе и 
 установить его согласно инструкции на странице [Установка Atom][Atom_install]
 
-После установки редактора переходим в меню Edit-Preferences
+- **После установки редактора переходим в меню Edit-Preferences**
+
 [[/images/RU_setup/Edit-preferences.png]]
+---
 
-Далее в раздел Install. В поиске набираем "sinumerik-highlight"
+- **Далее в раздел Install. В поиске набираем "sinumerik-highlight"**
+
+
 [[/images/RU_setup/Install-packages.png]]
+---
 
-И устанавливаем пакет
+- **И устанавливаем пакет**
+
+
 
 
 
