@@ -1,8 +1,8 @@
 ###Menu
 * [Home][home]
-  * [1st page][1st]
-  * [2nd page][2nd]  
+  * [1st page][Page_1]
+  * [2nd page][Page_2]  
 
 [home]: Home.md
-[1st]:[https://github.com/staniska/sinumerik-highlight/wiki/Page_1]
-[2nd]:[https://github.com/staniska/sinumerik-highlight/wiki/Page_2]
+[Page_1]:[https://github.com/staniska/sinumerik-highlight/wiki/Page_1]
+[Page_2]:[https://github.com/staniska/sinumerik-highlight/wiki/Page_2]
