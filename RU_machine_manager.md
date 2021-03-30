@@ -51,6 +51,14 @@
 
 [[/images/RU_setup/Machine_in_machine_manager.png]]
 
+В поле "Tools" для токарных и карусельных станков отображаются 
+инструменты с положениями режущей кромки, соответствующими положению суппорта
+относительно оси вращения. Т.е. если в технологическом цикле необходима проверка
+ориентации режущей кромки через системную переменную $TC_DP2, то в программе, для указания
+резца с положением кромки, например, 3, необходимо прописать "T103".
+[[/images/RU_setup/Tools_in_machine_manager.png]]
+
+
 [RU_cycles]:https://github.com/staniska/sinumerik-highlight/wiki/RU_cycles
 [RU_snippets]:https://github.com/staniska/sinumerik-highlight/wiki/RU_snippets
 
